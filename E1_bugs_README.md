@@ -1,6 +1,6 @@
 # E1 Bugs
 
-## List of real bugs
+## Folder with real bugs utilised
 /samples/
 
 ## Rationale
