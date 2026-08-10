@@ -23,6 +23,3 @@ The bug reports originate from Apache Camel, Apache Cayenne, Eclipse Mylyn (Gerr
 | Netflix NFGraph | 2 | `NegativeArraySizeException` occurs for data larger than `2GB / 3`. |
 | LinkedIn Voldemort | 19 | `ClockEntry` throws `IllegalArgumentException` because version `-532` is outside the valid range `(1, 32767)`. |
 
-## Source repository
-
-The original Experiment 1 data and source code are available in the [crowd-debug-firefly repository](https://github.com/christianadriano/crowd-debug-firefly).
