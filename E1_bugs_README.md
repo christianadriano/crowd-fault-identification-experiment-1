@@ -1,5 +1,9 @@
 # E1 Bugs
 
+## List of real bugs
+/samples/
+
+## Rationale
 This directory contains the data and source code for **Experiment 1 (E1)**, which evaluates debugging on 10 closed bug reports from Java open-source projects.
 
 ## Dataset
